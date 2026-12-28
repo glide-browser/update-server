@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="0.1.67a" appVersion="0.1.67a" platformVersion="162.0b5" buildID="20261208062251">
-    <patch type="complete" URL="https://github.com/glide-browser/glide/releases/download/0.1.67a/macos-x86_64.mar" hashFunction="sha512" hashValue="fee294e1e14512abc897cfe209082031079c286236ad3245afdc4a1f6481919db60870c96d88d68a261abcee7ad97009286e7862a4cb46d3303d42a740436b5c" size="96219184"/>
+  <update type="minor" displayVersion="0.1.68a" appVersion="0.1.68a" platformVersion="163.0b7" buildID="20261228060938">
+    <patch type="complete" URL="https://github.com/glide-browser/glide/releases/download/0.1.68a/macos-x86_64.mar" hashFunction="sha512" hashValue="ad9121e93a8273da53540ece32029f8e4911659a3dc8bc88852caf953a1302ade81f9f53499a1450a345f48ae6aab43909d1d7b05835d4195202d1212467bec1" size="95853528"/>
   </update>
 </updates>

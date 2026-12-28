@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <updates>
-  <update type="minor" displayVersion="0.1.67a" appVersion="0.1.67a" platformVersion="162.0b5" buildID="20261208062251">
-    <patch type="complete" URL="https://github.com/glide-browser/glide/releases/download/0.1.67a/windows-x86_64.mar" hashFunction="sha512" hashValue="b6c24acdc76714f618ad0710c1c48ad2e4c5ba353783493a748ea27c3a9dd9a1ce1de2234f36c00c3fca626b288ecd2ef5345e882550f1f3767ef95e6c2588bd" size="108680079"/>
+  <update type="minor" displayVersion="0.1.68a" appVersion="0.1.68a" platformVersion="163.0b7" buildID="20261228060938">
+    <patch type="complete" URL="https://github.com/glide-browser/glide/releases/download/0.1.68a/windows-x86_64.mar" hashFunction="sha512" hashValue="7963b47f928c6257dfc9d97f3bfd3431c1af9dc05f00d5f193ab16b6818aab7b2f0a3362479a0871ac24d4c86a2808aaa9edb76b5841dbccfe20d78556d264cf" size="108443927"/>
   </update>
 </updates>
